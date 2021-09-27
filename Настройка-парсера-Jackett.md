@@ -13,23 +13,9 @@
 Это скрипт который находит торренты по всем сайтам, ссылка на скрипт https://github.com/Jackett/Jackett
 
 1. Установите скрипт на хостинг или локальный веб-сервер.
-2. Откройте файл `/etc/nginx/sites-enabled/jac.conf`
-3. Допишите строку `add_header Access-Control-Allow-Origin '*';` чтобы было вот так:
-```
-server {
-   listen 80;
-   add_header Access-Control-Allow-Origin '*';
-
-   location /
-   {
-      proxy_pass http://127.0.0.1:9117;
-      proxy_http_version 1.1;
-   }
-}
-```
-4. Чтобы не писать длинный ключ, вы можете его поменять на короткий, откройте файл `config/Jackett/ServerConfig.json` и сократите строку `api_key: '.....'`
+2. В настройках Jackett установите галочку (External access) настройки по адресу http://{IP}:9117/UI/Dashboard
 5. Откройте приложение Lampa и откройте настройки - пункт парсер
 6. Включите парсер, выберите тип парсера (Jackett)
-7. Пропишите адрес скрипта в поле (Ссылка) и ключ в поле (Api ключ)
+7. Пропишите адрес скрипта в поле (Ссылка) например (192.168.0.101:9117) и ключ в поле (Api ключ)
 
 ![](https://i.postimg.cc/nLw4y51w/6.jpg)
