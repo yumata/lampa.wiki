@@ -19,3 +19,6 @@
 7. Пропишите адрес скрипта в поле (Ссылка) например (192.168.0.101:9117) и ключ в поле (Api ключ)
 
 ![](https://i.postimg.cc/nLw4y51w/6.jpg)
+
+### Установка Linux на Android - с настройкой jackett
+Подробнее https://telegra.ph/Ustanovka-Linux-na-Android---s-nastrojkoj-jackett-02-03
