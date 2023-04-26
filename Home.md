@@ -16,7 +16,7 @@ APK для Android TV приставок с ATV или AOSP на борту, м�
 Установить приложение Media Station X. В стартовых настройках MSX указать плейлист `msx.noname.h1n.ru` или `lampa.mx`
 
 ### Смогу ли я сразу смотреть фильмы после установки приложения?
-Нет. Однако, вы можете установить неофициальные [плагины](https://t.me/lampa_plugins) или использовать [TorrServer](https://t.me/TorrServe). Что такое TorrServer и как его настроить, смотрите [тут](https://github.com/yumata/lampa/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%B0%D1%80%D1%81%D0%B5%D1%80%D0%B0-Jackett).
+Нет. Однако, вы можете установить неофициальные [плагины](https://t.me/lampa_plugins) или использовать [TorrServer](https://t.me/TorrServe). Что такое TorrServer и как его настроить, смотрите [тут](https://github.com/yumata/lampa/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-TorrServer).
 
 
 ### А если я нашел баг в приложении или хочу внести предложение по улучшению функционала?
